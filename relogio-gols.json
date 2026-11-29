@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-11-29T17:39:19.074375+00:00",
+  "fetchedAt": "2026-11-29T23:57:12.442490+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/fra.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -47,15 +47,21 @@
       "completed": 12
     },
     {
-      "id": 2402441422,
-      "name": "Lyon",
-      "sourceId": "167",
-      "completed": 11
-    },
-    {
       "id": 1752765973,
       "name": "Nice",
       "sourceId": "2502",
+      "completed": 12
+    },
+    {
+      "id": 2402441422,
+      "name": "Lyon",
+      "sourceId": "167",
+      "completed": 12
+    },
+    {
+      "id": 3567689212,
+      "name": "Monaco",
+      "sourceId": "174",
       "completed": 12
     },
     {
@@ -65,28 +71,22 @@
       "completed": 12
     },
     {
-      "id": 3567689212,
-      "name": "Monaco",
-      "sourceId": "174",
-      "completed": 11
+      "id": 82960301,
+      "name": "Toulouse",
+      "sourceId": "179",
+      "completed": 12
     },
     {
       "id": 2966299739,
       "name": "Rennes",
       "sourceId": "169",
-      "completed": 11
+      "completed": 12
     },
     {
       "id": 1174966874,
       "name": "Lorient",
       "sourceId": "273",
       "completed": 12
-    },
-    {
-      "id": 82960301,
-      "name": "Toulouse",
-      "sourceId": "179",
-      "completed": 11
     },
     {
       "id": 1779709413,
@@ -2949,8 +2949,77 @@
       ],
       "firstScorer": 500750372,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401876386",
+      "date": "2026-11-29T16:15Z",
+      "home": 82960301,
+      "away": 2966299739,
+      "hg": 3,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 82960301,
+          "minute": "2",
+          "bin": 0
+        },
+        {
+          "team": 82960301,
+          "minute": "21",
+          "bin": 1
+        },
+        {
+          "team": 82960301,
+          "minute": "63",
+          "bin": 5
+        },
+        {
+          "team": 2966299739,
+          "minute": "90+5",
+          "bin": 7
+        },
+        {
+          "team": 2966299739,
+          "minute": "90+12",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 82960301,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401876389",
+      "date": "2026-11-29T19:45Z",
+      "home": 2402441422,
+      "away": 3567689212,
+      "hg": 1,
+      "ag": 3,
+      "goals": [
+        {
+          "team": 2402441422,
+          "minute": "15",
+          "bin": 0
+        },
+        {
+          "team": 3567689212,
+          "minute": "23",
+          "bin": 1
+        },
+        {
+          "team": 3567689212,
+          "minute": "71",
+          "bin": 5
+        },
+        {
+          "team": 3567689212,
+          "minute": "90+10",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 2402441422,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 106,
+  "completedMatches": 108,
   "excluded": []
 }
