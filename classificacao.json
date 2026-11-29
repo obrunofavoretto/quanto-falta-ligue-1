@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-11-28T18:48:58.624483+00:00",
+  "fetchedAt": "2026-11-29T00:25:48.984615+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -10,9 +10,9 @@
     {
       "id": 1119230110,
       "name": "Paris Saint-Germain",
-      "points": 26,
-      "played": 11,
-      "goalsFor": 25,
+      "points": 29,
+      "played": 12,
+      "goalsFor": 29,
       "goalsAgainst": 12,
       "position": 1,
       "sourceId": "160"
@@ -41,9 +41,9 @@
       "id": 3843196180,
       "name": "Lille",
       "points": 21,
-      "played": 11,
-      "goalsFor": 14,
-      "goalsAgainst": 8,
+      "played": 12,
+      "goalsFor": 15,
+      "goalsAgainst": 10,
       "position": 4,
       "sourceId": "166"
     },
@@ -58,13 +58,23 @@
       "sourceId": "167"
     },
     {
+      "id": 1752765973,
+      "name": "Nice",
+      "points": 20,
+      "played": 12,
+      "goalsFor": 21,
+      "goalsAgainst": 16,
+      "position": 6,
+      "sourceId": "2502"
+    },
+    {
       "id": 500750372,
       "name": "Marseille",
       "points": 18,
       "played": 11,
       "goalsFor": 24,
       "goalsAgainst": 17,
-      "position": 6,
+      "position": 7,
       "sourceId": "176"
     },
     {
@@ -74,18 +84,8 @@
       "played": 12,
       "goalsFor": 23,
       "goalsAgainst": 18,
-      "position": 7,
-      "sourceId": "175"
-    },
-    {
-      "id": 1752765973,
-      "name": "Nice",
-      "points": 17,
-      "played": 11,
-      "goalsFor": 17,
-      "goalsAgainst": 15,
       "position": 8,
-      "sourceId": "2502"
+      "sourceId": "175"
     },
     {
       "id": 3567689212,
@@ -111,9 +111,9 @@
       "id": 1174966874,
       "name": "Lorient",
       "points": 16,
-      "played": 11,
+      "played": 12,
       "goalsFor": 10,
-      "goalsAgainst": 9,
+      "goalsAgainst": 13,
       "position": 11,
       "sourceId": "273"
     },
@@ -130,22 +130,22 @@
     {
       "id": 1779709413,
       "name": "Le Mans",
-      "points": 11,
-      "played": 11,
-      "goalsFor": 15,
-      "goalsAgainst": 21,
+      "points": 14,
+      "played": 12,
+      "goalsFor": 17,
+      "goalsAgainst": 22,
       "position": 13,
       "sourceId": "2697"
     },
     {
-      "id": 2738976337,
-      "name": "Troyes",
-      "points": 11,
-      "played": 11,
-      "goalsFor": 10,
-      "goalsAgainst": 18,
+      "id": 726928465,
+      "name": "Strasbourg",
+      "points": 13,
+      "played": 12,
+      "goalsFor": 21,
+      "goalsAgainst": 24,
       "position": 14,
-      "sourceId": "170"
+      "sourceId": "180"
     },
     {
       "id": 1579487238,
@@ -158,14 +158,14 @@
       "sourceId": "172"
     },
     {
-      "id": 726928465,
-      "name": "Strasbourg",
-      "points": 10,
-      "played": 11,
-      "goalsFor": 18,
-      "goalsAgainst": 23,
+      "id": 2738976337,
+      "name": "Troyes",
+      "points": 11,
+      "played": 12,
+      "goalsFor": 11,
+      "goalsAgainst": 22,
       "position": 16,
-      "sourceId": "180"
+      "sourceId": "170"
     },
     {
       "id": 1036545329,
@@ -181,9 +181,9 @@
       "id": 3381639423,
       "name": "Le Havre",
       "points": 2,
-      "played": 11,
-      "goalsFor": 10,
-      "goalsAgainst": 25,
+      "played": 12,
+      "goalsFor": 11,
+      "goalsAgainst": 28,
       "position": 18,
       "sourceId": "3236"
     }
