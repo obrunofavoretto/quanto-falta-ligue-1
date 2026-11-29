@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-11-29T08:35:56.311413+00:00",
+  "fetchedAt": "2026-11-29T17:39:19.074375+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/fra.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -29,6 +29,12 @@
       "completed": 12
     },
     {
+      "id": 500750372,
+      "name": "Marseille",
+      "sourceId": "176",
+      "completed": 12
+    },
+    {
       "id": 2042223161,
       "name": "Brest",
       "sourceId": "6997",
@@ -51,12 +57,6 @@
       "name": "Nice",
       "sourceId": "2502",
       "completed": 12
-    },
-    {
-      "id": 500750372,
-      "name": "Marseille",
-      "sourceId": "176",
-      "completed": 11
     },
     {
       "id": 3070595033,
@@ -101,15 +101,15 @@
       "completed": 12
     },
     {
-      "id": 1579487238,
-      "name": "Auxerre",
-      "sourceId": "172",
-      "completed": 11
-    },
-    {
       "id": 2738976337,
       "name": "Troyes",
       "sourceId": "170",
+      "completed": 12
+    },
+    {
+      "id": 1579487238,
+      "name": "Auxerre",
+      "sourceId": "172",
       "completed": 12
     },
     {
@@ -2927,8 +2927,30 @@
       ],
       "firstScorer": 726928465,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401876393",
+      "date": "2026-11-29T14:00Z",
+      "home": 1579487238,
+      "away": 500750372,
+      "hg": 0,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 500750372,
+          "minute": "5",
+          "bin": 0
+        },
+        {
+          "team": 500750372,
+          "minute": "45+4",
+          "bin": 3
+        }
+      ],
+      "firstScorer": 500750372,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 105,
+  "completedMatches": 106,
   "excluded": []
 }

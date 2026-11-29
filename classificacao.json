@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-11-29T08:35:56.311413+00:00",
+  "fetchedAt": "2026-11-29T17:39:19.074375+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -28,13 +28,23 @@
       "sourceId": "6851"
     },
     {
+      "id": 500750372,
+      "name": "Marseille",
+      "points": 21,
+      "played": 12,
+      "goalsFor": 26,
+      "goalsAgainst": 17,
+      "position": 3,
+      "sourceId": "176"
+    },
+    {
       "id": 2042223161,
       "name": "Brest",
       "points": 21,
       "played": 12,
       "goalsFor": 20,
       "goalsAgainst": 12,
-      "position": 3,
+      "position": 4,
       "sourceId": "6997"
     },
     {
@@ -44,7 +54,7 @@
       "played": 12,
       "goalsFor": 15,
       "goalsAgainst": 10,
-      "position": 4,
+      "position": 5,
       "sourceId": "166"
     },
     {
@@ -54,7 +64,7 @@
       "played": 11,
       "goalsFor": 16,
       "goalsAgainst": 9,
-      "position": 5,
+      "position": 6,
       "sourceId": "167"
     },
     {
@@ -64,18 +74,8 @@
       "played": 12,
       "goalsFor": 21,
       "goalsAgainst": 16,
-      "position": 6,
-      "sourceId": "2502"
-    },
-    {
-      "id": 500750372,
-      "name": "Marseille",
-      "points": 18,
-      "played": 11,
-      "goalsFor": 24,
-      "goalsAgainst": 17,
       "position": 7,
-      "sourceId": "176"
+      "sourceId": "2502"
     },
     {
       "id": 3070595033,
@@ -148,24 +148,24 @@
       "sourceId": "180"
     },
     {
-      "id": 1579487238,
-      "name": "Auxerre",
-      "points": 11,
-      "played": 11,
-      "goalsFor": 14,
-      "goalsAgainst": 25,
-      "position": 15,
-      "sourceId": "172"
-    },
-    {
       "id": 2738976337,
       "name": "Troyes",
       "points": 11,
       "played": 12,
       "goalsFor": 11,
       "goalsAgainst": 22,
-      "position": 16,
+      "position": 15,
       "sourceId": "170"
+    },
+    {
+      "id": 1579487238,
+      "name": "Auxerre",
+      "points": 11,
+      "played": 12,
+      "goalsFor": 14,
+      "goalsAgainst": 27,
+      "position": 16,
+      "sourceId": "172"
     },
     {
       "id": 1036545329,
