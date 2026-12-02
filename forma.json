@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-12-01T10:39:43.284329+00:00",
+  "fetchedAt": "2026-12-02T08:45:21.413703+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -11,10 +11,23 @@
       "name": "Paris Saint-Germain",
       "points": 29,
       "played": 12,
-      "goalsFor": 29,
+      "goalsFor": 27,
       "goalsAgainst": 12,
       "position": 1,
       "recent": [
+        {
+          "id": "401876387",
+          "date": 1795895100000,
+          "home": "Paris Saint-Germain",
+          "away": "Lorient",
+          "hg": 2,
+          "ag": 0,
+          "points": 3,
+          "opponent": "Lorient",
+          "venue": "Casa",
+          "score": "2–0",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401876398",
           "date": 1795277700000,
@@ -131,23 +144,10 @@
           "venue": "Casa",
           "score": "1–2",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401876476",
-          "date": 1787943600000,
-          "home": "Lille",
-          "away": "Paris Saint-Germain",
-          "hg": 2,
-          "ag": 2,
-          "points": 1,
-          "opponent": "Lille",
-          "venue": "Fora",
-          "score": "2–2",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401876398",
-      "lastMatchDate": 1795277700000,
+      "lastMatchId": "401876387",
+      "lastMatchDate": 1795895100000,
       "sourceId": "160"
     },
     {
@@ -1596,9 +1596,22 @@
       "points": 16,
       "played": 12,
       "goalsFor": 10,
-      "goalsAgainst": 13,
+      "goalsAgainst": 11,
       "position": 12,
       "recent": [
+        {
+          "id": "401876387",
+          "date": 1795895100000,
+          "home": "Paris Saint-Germain",
+          "away": "Lorient",
+          "hg": 2,
+          "ag": 0,
+          "points": 0,
+          "opponent": "Paris Saint-Germain",
+          "venue": "Fora",
+          "score": "0–2",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401876401",
           "date": 1795364100000,
@@ -1715,23 +1728,10 @@
           "venue": "Fora",
           "score": "1–0",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401876482",
-          "date": 1788029100000,
-          "home": "Lorient",
-          "away": "Troyes",
-          "hg": 1,
-          "ag": 2,
-          "points": 0,
-          "opponent": "Troyes",
-          "venue": "Casa",
-          "score": "1–2",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401876401",
-      "lastMatchDate": 1795364100000,
+      "lastMatchId": "401876387",
+      "lastMatchDate": 1795895100000,
       "sourceId": "273"
     },
     {

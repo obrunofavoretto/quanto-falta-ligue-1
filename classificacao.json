@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-12-01T10:39:43.284329+00:00",
+  "fetchedAt": "2026-12-02T08:45:21.413703+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -12,7 +12,7 @@
       "name": "Paris Saint-Germain",
       "points": 29,
       "played": 12,
-      "goalsFor": 29,
+      "goalsFor": 27,
       "goalsAgainst": 12,
       "position": 1,
       "sourceId": "160"
@@ -123,7 +123,7 @@
       "points": 16,
       "played": 12,
       "goalsFor": 10,
-      "goalsAgainst": 13,
+      "goalsAgainst": 11,
       "position": 12,
       "sourceId": "273"
     },

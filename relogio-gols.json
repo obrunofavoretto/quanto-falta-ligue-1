@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-12-01T10:39:43.284329+00:00",
+  "fetchedAt": "2026-12-02T08:45:21.413703+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/fra.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -2830,6 +2830,28 @@
         }
       ],
       "firstScorer": 1036545329,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401876387",
+      "date": "2026-11-28T19:45Z",
+      "home": 1119230110,
+      "away": 1174966874,
+      "hg": 2,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 1119230110,
+          "minute": "32",
+          "bin": 2
+        },
+        {
+          "team": 1119230110,
+          "minute": "67",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 1119230110,
       "firstGoalStatus": "known"
     },
     {
