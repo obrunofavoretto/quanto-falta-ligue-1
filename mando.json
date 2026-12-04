@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-12-04T16:52:00.919288+00:00",
+  "fetchedAt": "2026-12-04T23:46:30.368438+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -18,12 +18,12 @@
         "goalsAgainst": 3
       },
       "away": {
-        "played": 7,
-        "points": 17,
-        "wins": 5,
+        "played": 8,
+        "points": 20,
+        "wins": 6,
         "draws": 2,
         "losses": 0,
-        "goalsFor": 18,
+        "goalsFor": 20,
         "goalsAgainst": 9
       }
     },
@@ -207,13 +207,13 @@
       "id": 82960301,
       "name": "Toulouse",
       "home": {
-        "played": 6,
+        "played": 7,
         "points": 10,
         "wins": 3,
         "draws": 1,
-        "losses": 2,
+        "losses": 3,
         "goalsFor": 9,
-        "goalsAgainst": 8
+        "goalsAgainst": 10
       },
       "away": {
         "played": 6,

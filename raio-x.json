@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-12-04T16:52:00.919288+00:00",
+  "fetchedAt": "2026-12-04T23:46:30.368438+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -9,12 +9,25 @@
     {
       "id": 1119230110,
       "name": "Paris Saint-Germain",
-      "points": 29,
-      "played": 12,
-      "goalsFor": 27,
+      "points": 32,
+      "played": 13,
+      "goalsFor": 29,
       "goalsAgainst": 12,
       "position": 1,
       "recent": [
+        {
+          "id": "401876378",
+          "date": 1796413500000,
+          "home": "Toulouse",
+          "away": "Paris Saint-Germain",
+          "hg": 0,
+          "ag": 2,
+          "points": 3,
+          "opponent": "Toulouse",
+          "venue": "Fora",
+          "score": "2–0",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401876387",
           "date": 1795895100000,
@@ -131,23 +144,10 @@
           "venue": "Fora",
           "score": "1–0",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401876469",
-          "date": 1788548700000,
-          "home": "Paris Saint-Germain",
-          "away": "Monaco",
-          "hg": 1,
-          "ag": 2,
-          "points": 0,
-          "opponent": "Monaco",
-          "venue": "Casa",
-          "score": "1–2",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401876387",
-      "lastMatchDate": 1795895100000,
+      "lastMatchId": "401876378",
+      "lastMatchDate": 1796413500000,
       "sourceId": "160"
     },
     {
@@ -1306,11 +1306,24 @@
       "id": 82960301,
       "name": "Toulouse",
       "points": 17,
-      "played": 12,
+      "played": 13,
       "goalsFor": 19,
-      "goalsAgainst": 17,
+      "goalsAgainst": 19,
       "position": 10,
       "recent": [
+        {
+          "id": "401876378",
+          "date": 1796413500000,
+          "home": "Toulouse",
+          "away": "Paris Saint-Germain",
+          "hg": 0,
+          "ag": 2,
+          "points": 0,
+          "opponent": "Paris Saint-Germain",
+          "venue": "Casa",
+          "score": "0–2",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401876386",
           "date": 1795968900000,
@@ -1427,23 +1440,10 @@
           "venue": "Fora",
           "score": "2–2",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401876468",
-          "date": 1788461100000,
-          "home": "Toulouse",
-          "away": "Lille",
-          "hg": 0,
-          "ag": 1,
-          "points": 0,
-          "opponent": "Lille",
-          "venue": "Casa",
-          "score": "0–1",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401876386",
-      "lastMatchDate": 1795968900000,
+      "lastMatchId": "401876378",
+      "lastMatchDate": 1796413500000,
       "sourceId": "179"
     },
     {
@@ -3397,14 +3397,6 @@
       "home": 3070595033,
       "away": 3381639423,
       "date": 1796499900000,
-      "round": "Rodada a confirmar",
-      "status": "scheduled"
-    },
-    {
-      "id": "82960301-1119230110",
-      "home": 82960301,
-      "away": 1119230110,
-      "date": 1796413500000,
       "round": "Rodada a confirmar",
       "status": "scheduled"
     },

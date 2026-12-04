@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-12-04T16:52:00.919288+00:00",
+  "fetchedAt": "2026-12-04T23:46:30.368438+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/fra.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -20,7 +20,7 @@
       "id": 1119230110,
       "name": "Paris Saint-Germain",
       "sourceId": "160",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 2559659102,
@@ -74,7 +74,7 @@
       "id": 82960301,
       "name": "Toulouse",
       "sourceId": "179",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 2966299739,
@@ -3040,8 +3040,30 @@
       ],
       "firstScorer": 2402441422,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401876378",
+      "date": "2026-12-04T19:45Z",
+      "home": 82960301,
+      "away": 1119230110,
+      "hg": 0,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 1119230110,
+          "minute": "15",
+          "bin": 0
+        },
+        {
+          "team": 1119230110,
+          "minute": "30",
+          "bin": 1
+        }
+      ],
+      "firstScorer": 1119230110,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 108,
+  "completedMatches": 109,
   "excluded": []
 }
