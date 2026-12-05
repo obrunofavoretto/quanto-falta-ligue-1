@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-12-05T17:01:41.046999+00:00",
+  "fetchedAt": "2026-12-05T23:05:07.779952+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/fra.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -26,7 +26,19 @@
       "id": 2559659102,
       "name": "Paris FC",
       "sourceId": "6851",
-      "completed": 12
+      "completed": 13
+    },
+    {
+      "id": 3567689212,
+      "name": "Monaco",
+      "sourceId": "174",
+      "completed": 13
+    },
+    {
+      "id": 3843196180,
+      "name": "Lille",
+      "sourceId": "166",
+      "completed": 13
     },
     {
       "id": 500750372,
@@ -38,12 +50,6 @@
       "id": 2042223161,
       "name": "Brest",
       "sourceId": "6997",
-      "completed": 12
-    },
-    {
-      "id": 3843196180,
-      "name": "Lille",
-      "sourceId": "166",
       "completed": 12
     },
     {
@@ -59,16 +65,16 @@
       "completed": 12
     },
     {
-      "id": 3567689212,
-      "name": "Monaco",
-      "sourceId": "174",
-      "completed": 12
+      "id": 1174966874,
+      "name": "Lorient",
+      "sourceId": "273",
+      "completed": 13
     },
     {
       "id": 3070595033,
       "name": "Lens",
       "sourceId": "175",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 82960301,
@@ -83,22 +89,22 @@
       "completed": 12
     },
     {
-      "id": 1174966874,
-      "name": "Lorient",
-      "sourceId": "273",
-      "completed": 12
-    },
-    {
       "id": 1779709413,
       "name": "Le Mans",
       "sourceId": "2697",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 726928465,
       "name": "Strasbourg",
       "sourceId": "180",
-      "completed": 12
+      "completed": 13
+    },
+    {
+      "id": 1579487238,
+      "name": "Auxerre",
+      "sourceId": "172",
+      "completed": 13
     },
     {
       "id": 2738976337,
@@ -107,22 +113,16 @@
       "completed": 12
     },
     {
-      "id": 1579487238,
-      "name": "Auxerre",
-      "sourceId": "172",
-      "completed": 12
-    },
-    {
       "id": 1036545329,
       "name": "Angers",
       "sourceId": "7868",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 3381639423,
       "name": "Le Havre",
       "sourceId": "3236",
-      "completed": 12
+      "completed": 13
     }
   ],
   "matches": [
@@ -3062,8 +3062,107 @@
       ],
       "firstScorer": 1119230110,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401876384",
+      "date": "2026-12-05T16:15Z",
+      "home": 3843196180,
+      "away": 1579487238,
+      "hg": 1,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 1579487238,
+          "minute": "11",
+          "bin": 0
+        },
+        {
+          "team": 3843196180,
+          "minute": "67",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 1579487238,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401876379",
+      "date": "2026-12-05T19:45Z",
+      "home": 726928465,
+      "away": 1174966874,
+      "hg": 0,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 1174966874,
+          "minute": "49",
+          "bin": 4
+        },
+        {
+          "team": 1174966874,
+          "minute": "58",
+          "bin": 4
+        }
+      ],
+      "firstScorer": 1174966874,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401876381",
+      "date": "2026-12-05T19:45Z",
+      "home": 2559659102,
+      "away": 1779709413,
+      "hg": 0,
+      "ag": 0,
+      "goals": [],
+      "firstScorer": null,
+      "firstGoalStatus": "goalless"
+    },
+    {
+      "id": "401876382",
+      "date": "2026-12-05T19:45Z",
+      "home": 3567689212,
+      "away": 1036545329,
+      "hg": 2,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 1036545329,
+          "minute": "6",
+          "bin": 0
+        },
+        {
+          "team": 3567689212,
+          "minute": "25",
+          "bin": 1
+        },
+        {
+          "team": 3567689212,
+          "minute": "89",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 1036545329,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401876385",
+      "date": "2026-12-05T19:45Z",
+      "home": 3070595033,
+      "away": 3381639423,
+      "hg": 0,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 3381639423,
+          "minute": "10",
+          "bin": 0
+        }
+      ],
+      "firstScorer": 3381639423,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 109,
+  "completedMatches": 114,
   "excluded": []
 }
