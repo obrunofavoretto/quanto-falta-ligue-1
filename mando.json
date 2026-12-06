@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-12-06T16:58:02.734582+00:00",
+  "fetchedAt": "2026-12-06T23:12:34.176951+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -25,6 +25,28 @@
         "losses": 0,
         "goalsFor": 20,
         "goalsAgainst": 9
+      }
+    },
+    {
+      "id": 500750372,
+      "name": "Marseille",
+      "home": {
+        "played": 7,
+        "points": 12,
+        "wins": 4,
+        "draws": 0,
+        "losses": 3,
+        "goalsFor": 16,
+        "goalsAgainst": 11
+      },
+      "away": {
+        "played": 6,
+        "points": 12,
+        "wins": 4,
+        "draws": 0,
+        "losses": 2,
+        "goalsFor": 11,
+        "goalsAgainst": 6
       }
     },
     {
@@ -116,28 +138,6 @@
       }
     },
     {
-      "id": 500750372,
-      "name": "Marseille",
-      "home": {
-        "played": 6,
-        "points": 9,
-        "wins": 3,
-        "draws": 0,
-        "losses": 3,
-        "goalsFor": 15,
-        "goalsAgainst": 11
-      },
-      "away": {
-        "played": 6,
-        "points": 12,
-        "wins": 4,
-        "draws": 0,
-        "losses": 2,
-        "goalsFor": 11,
-        "goalsAgainst": 6
-      }
-    },
-    {
       "id": 2042223161,
       "name": "Brest",
       "home": {
@@ -150,13 +150,13 @@
         "goalsAgainst": 6
       },
       "away": {
-        "played": 6,
+        "played": 7,
         "points": 11,
         "wins": 3,
         "draws": 2,
-        "losses": 1,
-        "goalsFor": 9,
-        "goalsAgainst": 6
+        "losses": 2,
+        "goalsFor": 12,
+        "goalsAgainst": 10
       }
     },
     {
@@ -172,13 +172,35 @@
         "goalsAgainst": 9
       },
       "away": {
-        "played": 5,
+        "played": 6,
         "points": 6,
         "wins": 2,
         "draws": 0,
-        "losses": 3,
+        "losses": 4,
         "goalsFor": 5,
-        "goalsAgainst": 7
+        "goalsAgainst": 8
+      }
+    },
+    {
+      "id": 2966299739,
+      "name": "Rennes",
+      "home": {
+        "played": 7,
+        "points": 16,
+        "wins": 5,
+        "draws": 1,
+        "losses": 1,
+        "goalsFor": 18,
+        "goalsAgainst": 10
+      },
+      "away": {
+        "played": 6,
+        "points": 4,
+        "wins": 1,
+        "draws": 1,
+        "losses": 4,
+        "goalsFor": 10,
+        "goalsAgainst": 18
       }
     },
     {
@@ -245,28 +267,6 @@
         "losses": 1,
         "goalsFor": 10,
         "goalsAgainst": 9
-      }
-    },
-    {
-      "id": 2966299739,
-      "name": "Rennes",
-      "home": {
-        "played": 6,
-        "points": 13,
-        "wins": 4,
-        "draws": 1,
-        "losses": 1,
-        "goalsFor": 14,
-        "goalsAgainst": 7
-      },
-      "away": {
-        "played": 6,
-        "points": 4,
-        "wins": 1,
-        "draws": 1,
-        "losses": 4,
-        "goalsFor": 10,
-        "goalsAgainst": 18
       }
     },
     {
