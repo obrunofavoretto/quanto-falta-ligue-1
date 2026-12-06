@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-12-06T07:12:37.766683+00:00",
+  "fetchedAt": "2026-12-06T16:58:02.734582+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -47,6 +47,28 @@
         "losses": 3,
         "goalsFor": 5,
         "goalsAgainst": 6
+      }
+    },
+    {
+      "id": 2402441422,
+      "name": "Lyon",
+      "home": {
+        "played": 6,
+        "points": 13,
+        "wins": 4,
+        "draws": 1,
+        "losses": 1,
+        "goalsFor": 13,
+        "goalsAgainst": 6
+      },
+      "away": {
+        "played": 7,
+        "points": 10,
+        "wins": 3,
+        "draws": 1,
+        "losses": 3,
+        "goalsFor": 6,
+        "goalsAgainst": 7
       }
     },
     {
@@ -157,28 +179,6 @@
         "losses": 3,
         "goalsFor": 5,
         "goalsAgainst": 7
-      }
-    },
-    {
-      "id": 2402441422,
-      "name": "Lyon",
-      "home": {
-        "played": 6,
-        "points": 13,
-        "wins": 4,
-        "draws": 1,
-        "losses": 1,
-        "goalsFor": 13,
-        "goalsAgainst": 6
-      },
-      "away": {
-        "played": 6,
-        "points": 7,
-        "wins": 2,
-        "draws": 1,
-        "losses": 3,
-        "goalsFor": 4,
-        "goalsAgainst": 6
       }
     },
     {
@@ -339,13 +339,13 @@
       "id": 2738976337,
       "name": "Troyes",
       "home": {
-        "played": 6,
+        "played": 7,
         "points": 7,
         "wins": 2,
         "draws": 1,
-        "losses": 3,
-        "goalsFor": 8,
-        "goalsAgainst": 12
+        "losses": 4,
+        "goalsFor": 9,
+        "goalsAgainst": 14
       },
       "away": {
         "played": 6,

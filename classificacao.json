@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-12-06T07:12:37.766683+00:00",
+  "fetchedAt": "2026-12-06T16:58:02.734582+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -28,13 +28,23 @@
       "sourceId": "6851"
     },
     {
+      "id": 2402441422,
+      "name": "Lyon",
+      "points": 23,
+      "played": 13,
+      "goalsFor": 19,
+      "goalsAgainst": 13,
+      "position": 3,
+      "sourceId": "167"
+    },
+    {
       "id": 3567689212,
       "name": "Monaco",
       "points": 23,
       "played": 13,
       "goalsFor": 19,
       "goalsAgainst": 14,
-      "position": 3,
+      "position": 4,
       "sourceId": "174"
     },
     {
@@ -44,7 +54,7 @@
       "played": 13,
       "goalsFor": 16,
       "goalsAgainst": 11,
-      "position": 4,
+      "position": 5,
       "sourceId": "166"
     },
     {
@@ -54,7 +64,7 @@
       "played": 12,
       "goalsFor": 26,
       "goalsAgainst": 17,
-      "position": 5,
+      "position": 6,
       "sourceId": "176"
     },
     {
@@ -64,7 +74,7 @@
       "played": 12,
       "goalsFor": 20,
       "goalsAgainst": 12,
-      "position": 6,
+      "position": 7,
       "sourceId": "6997"
     },
     {
@@ -74,18 +84,8 @@
       "played": 12,
       "goalsFor": 21,
       "goalsAgainst": 16,
-      "position": 7,
-      "sourceId": "2502"
-    },
-    {
-      "id": 2402441422,
-      "name": "Lyon",
-      "points": 20,
-      "played": 12,
-      "goalsFor": 17,
-      "goalsAgainst": 12,
       "position": 8,
-      "sourceId": "167"
+      "sourceId": "2502"
     },
     {
       "id": 1174966874,
@@ -161,9 +161,9 @@
       "id": 2738976337,
       "name": "Troyes",
       "points": 11,
-      "played": 12,
-      "goalsFor": 11,
-      "goalsAgainst": 22,
+      "played": 13,
+      "goalsFor": 12,
+      "goalsAgainst": 24,
       "position": 16,
       "sourceId": "170"
     },
