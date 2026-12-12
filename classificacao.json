@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-12-11T20:41:39.750555+00:00",
+  "fetchedAt": "2026-12-12T10:57:39.857816+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -108,24 +108,24 @@
       "sourceId": "273"
     },
     {
+      "id": 82960301,
+      "name": "Toulouse",
+      "points": 18,
+      "played": 14,
+      "goalsFor": 20,
+      "goalsAgainst": 20,
+      "position": 11,
+      "sourceId": "179"
+    },
+    {
       "id": 3070595033,
       "name": "Lens",
       "points": 17,
       "played": 13,
       "goalsFor": 23,
       "goalsAgainst": 19,
-      "position": 11,
-      "sourceId": "175"
-    },
-    {
-      "id": 82960301,
-      "name": "Toulouse",
-      "points": 17,
-      "played": 13,
-      "goalsFor": 19,
-      "goalsAgainst": 19,
       "position": 12,
-      "sourceId": "179"
+      "sourceId": "175"
     },
     {
       "id": 1779709413,
@@ -150,10 +150,10 @@
     {
       "id": 1579487238,
       "name": "Auxerre",
-      "points": 12,
-      "played": 13,
-      "goalsFor": 15,
-      "goalsAgainst": 28,
+      "points": 13,
+      "played": 14,
+      "goalsFor": 16,
+      "goalsAgainst": 29,
       "position": 15,
       "sourceId": "172"
     },
