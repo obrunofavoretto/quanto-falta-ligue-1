@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-12-13T02:42:49.305254+00:00",
+  "fetchedAt": "2026-12-13T17:23:53.854856+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -128,13 +128,35 @@
         "goalsAgainst": 5
       },
       "away": {
-        "played": 6,
+        "played": 7,
         "points": 10,
         "wins": 3,
         "draws": 1,
+        "losses": 3,
+        "goalsFor": 8,
+        "goalsAgainst": 8
+      }
+    },
+    {
+      "id": 1174966874,
+      "name": "Lorient",
+      "home": {
+        "played": 7,
+        "points": 11,
+        "wins": 3,
+        "draws": 2,
         "losses": 2,
         "goalsFor": 8,
-        "goalsAgainst": 6
+        "goalsAgainst": 7
+      },
+      "away": {
+        "played": 7,
+        "points": 11,
+        "wins": 3,
+        "draws": 2,
+        "losses": 2,
+        "goalsFor": 6,
+        "goalsAgainst": 4
       }
     },
     {
@@ -223,28 +245,6 @@
         "losses": 4,
         "goalsFor": 10,
         "goalsAgainst": 18
-      }
-    },
-    {
-      "id": 1174966874,
-      "name": "Lorient",
-      "home": {
-        "played": 6,
-        "points": 8,
-        "wins": 2,
-        "draws": 2,
-        "losses": 2,
-        "goalsFor": 6,
-        "goalsAgainst": 7
-      },
-      "away": {
-        "played": 7,
-        "points": 11,
-        "wins": 3,
-        "draws": 2,
-        "losses": 2,
-        "goalsFor": 6,
-        "goalsAgainst": 4
       }
     },
     {
