@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-12-13T17:23:53.854856+00:00",
+  "fetchedAt": "2026-12-14T07:40:17.810287+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -40,13 +40,13 @@
         "goalsAgainst": 11
       },
       "away": {
-        "played": 6,
-        "points": 12,
-        "wins": 4,
+        "played": 7,
+        "points": 15,
+        "wins": 5,
         "draws": 0,
         "losses": 2,
-        "goalsFor": 11,
-        "goalsAgainst": 6
+        "goalsFor": 13,
+        "goalsAgainst": 7
       }
     },
     {
@@ -75,13 +75,13 @@
       "id": 2402441422,
       "name": "Lyon",
       "home": {
-        "played": 6,
+        "played": 7,
         "points": 13,
         "wins": 4,
         "draws": 1,
-        "losses": 1,
-        "goalsFor": 13,
-        "goalsAgainst": 6
+        "losses": 2,
+        "goalsFor": 14,
+        "goalsAgainst": 8
       },
       "away": {
         "played": 7,
@@ -106,13 +106,35 @@
         "goalsAgainst": 6
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "points": 11,
         "wins": 3,
         "draws": 2,
-        "losses": 2,
-        "goalsFor": 9,
-        "goalsAgainst": 8
+        "losses": 3,
+        "goalsFor": 11,
+        "goalsAgainst": 12
+      }
+    },
+    {
+      "id": 2966299739,
+      "name": "Rennes",
+      "home": {
+        "played": 8,
+        "points": 19,
+        "wins": 6,
+        "draws": 1,
+        "losses": 1,
+        "goalsFor": 22,
+        "goalsAgainst": 12
+      },
+      "away": {
+        "played": 6,
+        "points": 4,
+        "wins": 1,
+        "draws": 1,
+        "losses": 4,
+        "goalsFor": 10,
+        "goalsAgainst": 18
       }
     },
     {
@@ -223,28 +245,6 @@
         "losses": 4,
         "goalsFor": 5,
         "goalsAgainst": 8
-      }
-    },
-    {
-      "id": 2966299739,
-      "name": "Rennes",
-      "home": {
-        "played": 7,
-        "points": 16,
-        "wins": 5,
-        "draws": 1,
-        "losses": 1,
-        "goalsFor": 18,
-        "goalsAgainst": 10
-      },
-      "away": {
-        "played": 6,
-        "points": 4,
-        "wins": 1,
-        "draws": 1,
-        "losses": 4,
-        "goalsFor": 10,
-        "goalsAgainst": 18
       }
     },
     {

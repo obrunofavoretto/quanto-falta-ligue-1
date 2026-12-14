@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2026-12-13T17:23:53.854856+00:00",
+  "fetchedAt": "2026-12-14T07:40:17.810287+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -153,12 +153,25 @@
     {
       "id": 500750372,
       "name": "Marseille",
-      "points": 24,
-      "played": 13,
-      "goalsFor": 27,
-      "goalsAgainst": 17,
+      "points": 27,
+      "played": 14,
+      "goalsFor": 29,
+      "goalsAgainst": 18,
       "position": 2,
       "recent": [
+        {
+          "id": "401876368",
+          "date": 1797191100000,
+          "home": "Lyon",
+          "away": "Marseille",
+          "hg": 1,
+          "ag": 2,
+          "points": 3,
+          "opponent": "Lyon",
+          "venue": "Fora",
+          "score": "2–1",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401876383",
           "date": 1796586300000,
@@ -275,23 +288,10 @@
           "venue": "Casa",
           "score": "1–2",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401876459",
-          "date": 1789152300000,
-          "home": "Rennes",
-          "away": "Marseille",
-          "hg": 1,
-          "ag": 0,
-          "points": 0,
-          "opponent": "Rennes",
-          "venue": "Fora",
-          "score": "0–1",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401876383",
-      "lastMatchDate": 1796586300000,
+      "lastMatchId": "401876368",
+      "lastMatchDate": 1797191100000,
       "sourceId": "176"
     },
     {
@@ -442,11 +442,24 @@
       "id": 2402441422,
       "name": "Lyon",
       "points": 23,
-      "played": 13,
-      "goalsFor": 19,
-      "goalsAgainst": 13,
+      "played": 14,
+      "goalsFor": 20,
+      "goalsAgainst": 15,
       "position": 4,
       "recent": [
+        {
+          "id": "401876368",
+          "date": 1797191100000,
+          "home": "Lyon",
+          "away": "Marseille",
+          "hg": 1,
+          "ag": 2,
+          "points": 0,
+          "opponent": "Marseille",
+          "venue": "Casa",
+          "score": "1–2",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401876377",
           "date": 1796565600000,
@@ -563,34 +576,34 @@
           "venue": "Casa",
           "score": "4–0",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401876460",
-          "date": 1789238700000,
-          "home": "Paris FC",
-          "away": "Lyon",
-          "hg": 0,
-          "ag": 0,
-          "points": 1,
-          "opponent": "Paris FC",
-          "venue": "Fora",
-          "score": "0–0",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401876377",
-      "lastMatchDate": 1796565600000,
+      "lastMatchId": "401876368",
+      "lastMatchDate": 1797191100000,
       "sourceId": "167"
     },
     {
       "id": 3567689212,
       "name": "Monaco",
       "points": 23,
-      "played": 13,
-      "goalsFor": 19,
-      "goalsAgainst": 14,
+      "played": 14,
+      "goalsFor": 21,
+      "goalsAgainst": 18,
       "position": 5,
       "recent": [
+        {
+          "id": "401876369",
+          "date": 1797178500000,
+          "home": "Rennes",
+          "away": "Monaco",
+          "hg": 4,
+          "ag": 2,
+          "points": 0,
+          "opponent": "Rennes",
+          "venue": "Fora",
+          "score": "2–4",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401876382",
           "date": 1796499900000,
@@ -707,24 +720,155 @@
           "venue": "Casa",
           "score": "2–1",
           "round": "Rodada a confirmar"
+        }
+      ],
+      "lastMatchId": "401876369",
+      "lastMatchDate": 1797178500000,
+      "sourceId": "174"
+    },
+    {
+      "id": 2966299739,
+      "name": "Rennes",
+      "points": 23,
+      "played": 14,
+      "goalsFor": 32,
+      "goalsAgainst": 30,
+      "position": 6,
+      "recent": [
+        {
+          "id": "401876369",
+          "date": 1797178500000,
+          "home": "Rennes",
+          "away": "Monaco",
+          "hg": 4,
+          "ag": 2,
+          "points": 3,
+          "opponent": "Monaco",
+          "venue": "Casa",
+          "score": "4–2",
+          "round": "Rodada a confirmar"
         },
         {
-          "id": "401876458",
-          "date": 1789226100000,
-          "home": "Strasbourg",
-          "away": "Monaco",
+          "id": "401876380",
+          "date": 1796573700000,
+          "home": "Rennes",
+          "away": "Brest",
+          "hg": 4,
+          "ag": 3,
+          "points": 3,
+          "opponent": "Brest",
+          "venue": "Casa",
+          "score": "4–3",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401876386",
+          "date": 1795968900000,
+          "home": "Toulouse",
+          "away": "Rennes",
+          "hg": 3,
+          "ag": 2,
+          "points": 0,
+          "opponent": "Toulouse",
+          "venue": "Fora",
+          "score": "2–3",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401876401",
+          "date": 1795364100000,
+          "home": "Lorient",
+          "away": "Rennes",
           "hg": 1,
           "ag": 1,
           "points": 1,
-          "opponent": "Strasbourg",
+          "opponent": "Lorient",
           "venue": "Fora",
           "score": "1–1",
           "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401876406",
+          "date": 1794146400000,
+          "home": "Rennes",
+          "away": "Lille",
+          "hg": 1,
+          "ag": 2,
+          "points": 0,
+          "opponent": "Lille",
+          "venue": "Casa",
+          "score": "1–2",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401876416",
+          "date": 1793383200000,
+          "home": "Nice",
+          "away": "Rennes",
+          "hg": 5,
+          "ag": 2,
+          "points": 0,
+          "opponent": "Nice",
+          "venue": "Fora",
+          "score": "2–5",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401876424",
+          "date": 1792944900000,
+          "home": "Rennes",
+          "away": "Strasbourg",
+          "hg": 3,
+          "ag": 0,
+          "points": 3,
+          "opponent": "Strasbourg",
+          "venue": "Casa",
+          "score": "3–0",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401876433",
+          "date": 1792336500000,
+          "home": "Paris FC",
+          "away": "Rennes",
+          "hg": 4,
+          "ag": 3,
+          "points": 0,
+          "opponent": "Paris FC",
+          "venue": "Fora",
+          "score": "3–4",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401876441",
+          "date": 1791731700000,
+          "home": "Rennes",
+          "away": "Auxerre",
+          "hg": 4,
+          "ag": 1,
+          "points": 3,
+          "opponent": "Auxerre",
+          "venue": "Casa",
+          "score": "4–1",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401876454",
+          "date": 1789843500000,
+          "home": "Lyon",
+          "away": "Rennes",
+          "hg": 4,
+          "ag": 0,
+          "points": 0,
+          "opponent": "Lyon",
+          "venue": "Fora",
+          "score": "0–4",
+          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401876382",
-      "lastMatchDate": 1796499900000,
-      "sourceId": "174"
+      "lastMatchId": "401876369",
+      "lastMatchDate": 1797178500000,
+      "sourceId": "169"
     },
     {
       "id": 3843196180,
@@ -733,7 +877,7 @@
       "played": 14,
       "goalsFor": 16,
       "goalsAgainst": 13,
-      "position": 6,
+      "position": 7,
       "recent": [
         {
           "id": "401876372",
@@ -877,7 +1021,7 @@
       "played": 14,
       "goalsFor": 14,
       "goalsAgainst": 11,
-      "position": 7,
+      "position": 8,
       "recent": [
         {
           "id": "401876372",
@@ -1021,7 +1165,7 @@
       "played": 14,
       "goalsFor": 23,
       "goalsAgainst": 17,
-      "position": 8,
+      "position": 9,
       "recent": [
         {
           "id": "401876374",
@@ -1165,7 +1309,7 @@
       "played": 14,
       "goalsFor": 25,
       "goalsAgainst": 20,
-      "position": 9,
+      "position": 10,
       "recent": [
         {
           "id": "401876371",
@@ -1309,7 +1453,7 @@
       "played": 14,
       "goalsFor": 22,
       "goalsAgainst": 19,
-      "position": 10,
+      "position": 11,
       "recent": [
         {
           "id": "401876371",
@@ -1445,150 +1589,6 @@
       "lastMatchId": "401876371",
       "lastMatchDate": 1797104700000,
       "sourceId": "2502"
-    },
-    {
-      "id": 2966299739,
-      "name": "Rennes",
-      "points": 20,
-      "played": 13,
-      "goalsFor": 28,
-      "goalsAgainst": 28,
-      "position": 11,
-      "recent": [
-        {
-          "id": "401876380",
-          "date": 1796573700000,
-          "home": "Rennes",
-          "away": "Brest",
-          "hg": 4,
-          "ag": 3,
-          "points": 3,
-          "opponent": "Brest",
-          "venue": "Casa",
-          "score": "4–3",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401876386",
-          "date": 1795968900000,
-          "home": "Toulouse",
-          "away": "Rennes",
-          "hg": 3,
-          "ag": 2,
-          "points": 0,
-          "opponent": "Toulouse",
-          "venue": "Fora",
-          "score": "2–3",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401876401",
-          "date": 1795364100000,
-          "home": "Lorient",
-          "away": "Rennes",
-          "hg": 1,
-          "ag": 1,
-          "points": 1,
-          "opponent": "Lorient",
-          "venue": "Fora",
-          "score": "1–1",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401876406",
-          "date": 1794146400000,
-          "home": "Rennes",
-          "away": "Lille",
-          "hg": 1,
-          "ag": 2,
-          "points": 0,
-          "opponent": "Lille",
-          "venue": "Casa",
-          "score": "1–2",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401876416",
-          "date": 1793383200000,
-          "home": "Nice",
-          "away": "Rennes",
-          "hg": 5,
-          "ag": 2,
-          "points": 0,
-          "opponent": "Nice",
-          "venue": "Fora",
-          "score": "2–5",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401876424",
-          "date": 1792944900000,
-          "home": "Rennes",
-          "away": "Strasbourg",
-          "hg": 3,
-          "ag": 0,
-          "points": 3,
-          "opponent": "Strasbourg",
-          "venue": "Casa",
-          "score": "3–0",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401876433",
-          "date": 1792336500000,
-          "home": "Paris FC",
-          "away": "Rennes",
-          "hg": 4,
-          "ag": 3,
-          "points": 0,
-          "opponent": "Paris FC",
-          "venue": "Fora",
-          "score": "3–4",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401876441",
-          "date": 1791731700000,
-          "home": "Rennes",
-          "away": "Auxerre",
-          "hg": 4,
-          "ag": 1,
-          "points": 3,
-          "opponent": "Auxerre",
-          "venue": "Casa",
-          "score": "4–1",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401876454",
-          "date": 1789843500000,
-          "home": "Lyon",
-          "away": "Rennes",
-          "hg": 4,
-          "ag": 0,
-          "points": 0,
-          "opponent": "Lyon",
-          "venue": "Fora",
-          "score": "0–4",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401876459",
-          "date": 1789152300000,
-          "home": "Rennes",
-          "away": "Marseille",
-          "hg": 1,
-          "ag": 0,
-          "points": 3,
-          "opponent": "Marseille",
-          "venue": "Casa",
-          "score": "1–0",
-          "round": "Rodada a confirmar"
-        }
-      ],
-      "lastMatchId": "401876380",
-      "lastMatchDate": 1796573700000,
-      "sourceId": "169"
     },
     {
       "id": 82960301,
