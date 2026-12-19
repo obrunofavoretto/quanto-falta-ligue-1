@@ -8,5 +8,9 @@
   "season": "2026–27",
   "article": "2026–27_Ligue_1",
   "espn": "fra.1",
-  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1"
+  "source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
+  "pointsAdjustments": {
+    "Marseille": -1
+  },
+  "pointsAdjustmentsSource": "https://www.lfp.fr/article/decision-de-la-commission-de-controle-des-clubs-professionnels-du-17-12-2026"
 }

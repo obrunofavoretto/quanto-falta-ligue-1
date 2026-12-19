@@ -57,6 +57,8 @@ def build(config, snapshot, espn, previous=None):
         ids[t['id']]=cid;names[n(t['name'])]=cid
         teams.append(dict(id=cid,name=t['name'],points=t.get('points',t.get('Pts')),played=t.get('played',t.get('Pld')),
                           goalsFor=t.get('goals_for',t.get('GF')),goalsAgainst=t.get('goals_against',t.get('GA')),position=i+1))
+        if t.get('pointsAdjustment'):
+            teams[-1]['pointsAdjustment']=t['pointsAdjustment']
     if len(teams)!=count or len({t['id'] for t in teams})!=count:raise ValueError('Cadastro inválido')
     byid={t['id']:t for t in teams}; matrix={}; wiki_matches=snapshot['matches'].values()
     for m in wiki_matches:
@@ -166,7 +168,8 @@ def main():
         snapshot=parse_snapshot(wiki)
     else:
         from parser import parse
-        snapshot=parse(wiki,config['key'],dict(clubs=config['clubs'],season=config['season'],article=config['article'],teams='all'))
+        snapshot=parse(wiki,config['key'],dict(clubs=config['clubs'],season=config['season'],article=config['article'],teams='all',
+                                                points_adjustments=config.get('pointsAdjustments',{})))
     espn=json.loads(read_url('https://site.api.espn.com/apis/site/v2/sports/soccer/'+config['espn']+'/scoreboard?dates='+str(config['year'])+'&limit=1000',15_000_000))
     previous=json.loads(Path('mudancas.json').read_text()) if Path('mudancas.json').exists() else None
     data=build(config,snapshot,espn,previous)

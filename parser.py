@@ -127,10 +127,23 @@ def parse(html, slug, config):
         if len(rows) == size and len({r['id'] for r in rows}) == size: candidates.append(rows)
     if len(candidates) != 1: raise ValueError('Classificação geral única não encontrada')
     standings = candidates[0]
+    # Ajustes administrativos devem ser explícitos, documentados e limitados
+    # à temporada/clubes configurados; não dispensam a conciliação dos jogos.
+    adjustments = config.get('points_adjustments', {})
+    if not set(adjustments).issubset(set(names.values())):
+        raise ValueError('Clube com ajuste de pontos não identificado')
     for t in standings:
         key = t['id']
-        if (t['Pld'],t['W'],t['D'],t['GF'],t['GA'],t['Pts']) != (played[key],wins[key],draws[key],gf[key],ga[key],3*wins[key]+draws[key]):
-            raise ValueError('Tabela e matriz não conciliadas: '+t['name'])
+        adjustment = adjustments.get(t['name'], 0)
+        if type(adjustment) is not int or adjustment > 0:
+            raise ValueError('Ajuste de pontos inválido: '+t['name'])
+        expected = (played[key], wins[key], draws[key], gf[key], ga[key],
+                    3*wins[key]+draws[key]+adjustment)
+        actual = (t['Pld'], t['W'], t['D'], t['GF'], t['GA'], t['Pts'])
+        if actual != expected:
+            raise ValueError(f"Tabela e matriz não conciliadas: {t['name']}; tabela={actual}, esperado={expected}")
+        if adjustment:
+            t['pointsAdjustment'] = adjustment
     if config['teams'] != 'all' and not set(config['teams']).issubset(set(names.values())):
         raise ValueError('Clube monitorado não identificado')
     aliases = config.get('aliases', {})
