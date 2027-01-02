@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2027-01-02T11:16:20.448174+00:00",
+  "fetchedAt": "2027-01-02T18:10:39.243104+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -21,9 +21,9 @@
       "id": 500750372,
       "name": "Marseille",
       "points": 26,
-      "played": 14,
-      "goalsFor": 29,
-      "goalsAgainst": 18,
+      "played": 15,
+      "goalsFor": 30,
+      "goalsAgainst": 20,
       "position": 2,
       "pointsAdjustment": -1,
       "sourceId": "176"
@@ -39,13 +39,23 @@
       "sourceId": "6851"
     },
     {
+      "id": 2042223161,
+      "name": "Brest",
+      "points": 24,
+      "played": 15,
+      "goalsFor": 25,
+      "goalsAgainst": 18,
+      "position": 4,
+      "sourceId": "6997"
+    },
+    {
       "id": 2402441422,
       "name": "Lyon",
       "points": 23,
       "played": 14,
       "goalsFor": 20,
       "goalsAgainst": 15,
-      "position": 4,
+      "position": 5,
       "sourceId": "167"
     },
     {
@@ -55,7 +65,7 @@
       "played": 14,
       "goalsFor": 21,
       "goalsAgainst": 18,
-      "position": 5,
+      "position": 6,
       "sourceId": "174"
     },
     {
@@ -65,7 +75,7 @@
       "played": 14,
       "goalsFor": 32,
       "goalsAgainst": 30,
-      "position": 6,
+      "position": 7,
       "sourceId": "169"
     },
     {
@@ -75,7 +85,7 @@
       "played": 14,
       "goalsFor": 16,
       "goalsAgainst": 13,
-      "position": 7,
+      "position": 8,
       "sourceId": "166"
     },
     {
@@ -85,18 +95,8 @@
       "played": 14,
       "goalsFor": 14,
       "goalsAgainst": 11,
-      "position": 8,
-      "sourceId": "273"
-    },
-    {
-      "id": 2042223161,
-      "name": "Brest",
-      "points": 21,
-      "played": 14,
-      "goalsFor": 23,
-      "goalsAgainst": 17,
       "position": 9,
-      "sourceId": "6997"
+      "sourceId": "273"
     },
     {
       "id": 3070595033,

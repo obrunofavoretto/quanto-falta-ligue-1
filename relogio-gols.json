@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2027-01-02T11:16:20.448174+00:00",
+  "fetchedAt": "2027-01-02T18:10:39.243104+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/fra.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -26,13 +26,19 @@
       "id": 500750372,
       "name": "Marseille",
       "sourceId": "176",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 2559659102,
       "name": "Paris FC",
       "sourceId": "6851",
       "completed": 14
+    },
+    {
+      "id": 2042223161,
+      "name": "Brest",
+      "sourceId": "6997",
+      "completed": 15
     },
     {
       "id": 2402441422,
@@ -62,12 +68,6 @@
       "id": 1174966874,
       "name": "Lorient",
       "sourceId": "273",
-      "completed": 14
-    },
-    {
-      "id": 2042223161,
-      "name": "Brest",
-      "sourceId": "6997",
       "completed": 14
     },
     {
@@ -3472,6 +3472,6 @@
       "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 126,
+  "completedMatches": 127,
   "excluded": []
 }

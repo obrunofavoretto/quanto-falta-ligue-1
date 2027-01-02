@@ -1,7 +1,7 @@
 {
   "league": "fra-ligue-1",
   "season": 2026,
-  "fetchedAt": "2027-01-02T11:16:20.448174+00:00",
+  "fetchedAt": "2027-01-02T18:10:39.243104+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Ligue_1",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -40,13 +40,13 @@
         "goalsAgainst": 11
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "points": 15,
         "wins": 5,
         "draws": 0,
-        "losses": 2,
-        "goalsFor": 13,
-        "goalsAgainst": 7
+        "losses": 3,
+        "goalsFor": 14,
+        "goalsAgainst": 9
       }
     },
     {
@@ -69,6 +69,28 @@
         "losses": 4,
         "goalsFor": 5,
         "goalsAgainst": 8
+      }
+    },
+    {
+      "id": 2042223161,
+      "name": "Brest",
+      "home": {
+        "played": 8,
+        "points": 13,
+        "wins": 4,
+        "draws": 1,
+        "losses": 3,
+        "goalsFor": 13,
+        "goalsAgainst": 8
+      },
+      "away": {
+        "played": 7,
+        "points": 11,
+        "wins": 3,
+        "draws": 2,
+        "losses": 2,
+        "goalsFor": 12,
+        "goalsAgainst": 10
       }
     },
     {
@@ -179,28 +201,6 @@
         "losses": 2,
         "goalsFor": 6,
         "goalsAgainst": 4
-      }
-    },
-    {
-      "id": 2042223161,
-      "name": "Brest",
-      "home": {
-        "played": 7,
-        "points": 10,
-        "wins": 3,
-        "draws": 1,
-        "losses": 3,
-        "goalsFor": 11,
-        "goalsAgainst": 7
-      },
-      "away": {
-        "played": 7,
-        "points": 11,
-        "wins": 3,
-        "draws": 2,
-        "losses": 2,
-        "goalsFor": 12,
-        "goalsAgainst": 10
       }
     },
     {
